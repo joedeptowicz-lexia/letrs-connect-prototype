@@ -271,7 +271,7 @@ section.row:first-of-type{margin-top:32px}
 
 /* Player */
 .layer{position:fixed;inset:0;z-index:100}
-.pscrim{position:absolute;inset:0;background:rgba(2,2,5,.9)}
+.pscrim{position:absolute;inset:0;background:rgba(0,0,0,.98)}
 .p-close{position:absolute;right:max(48px,env(safe-area-inset-right,0px));top:calc(32px + env(safe-area-inset-top,0px));width:48px;height:48px;border:0;background:none;color:#fff;border-radius:50%;display:grid;place-items:center;z-index:5}
 .p-info{position:absolute;left:40px;top:calc(40px + env(safe-area-inset-top,0px));width:min(324px,calc(50vw - 300px));color:#fff;z-index:3}
 .p-auth{display:flex;align-items:center;gap:8px;font-size:16px;line-height:28px}
